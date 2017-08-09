@@ -20,25 +20,22 @@ Bundle 'idris-hackers/idris-vim'
 
 단축키:
 
-- `<LocalLeader>r` reload file
-- `<LocalLeader>t` show type
-- `<LocalLeader>d` Create an initial clause for a type declaration.
-- `<LocalLeader>b` Same as \d but for an initial typeclass method impl.
-- `<LocalLeader>md` Same as \d but for a proof clause
-- `<LocalLeader>c` case split
-- `<LocalLeader>mc` make case
-- `<LocalLeader>w` add with clause
-- `<LocalLeader>e` evaluate expression
+- `<LocalLeader>r` 파일 갱신(reload file)
+- `<LocalLeader>t` 타입 보기(show type)
+- `<LocalLeader>d` 타입 선언을 위한 초기 절 만들기(Create an initial clause for a type declaration.)
+- `<LocalLeader>b` 타입클래스 메서드 구현을 위한 초기 절 만들기(Same as \d but for an initial typeclass method impl.)
+- `<LocalLeader>md` proof 절을 위한 초기 절 만들기(Same as \d but for a proof clause)
+- `<LocalLeader>c` 케이스 분할(case split)
+- `<LocalLeader>mc` 케이스 만들기(make case)
+- `<LocalLeader>w` with절 추가(add with clause)
+- `<LocalLeader>e` 식 평가(evaluate expression)
 - `<LocalLeader>l` make lemma
-- `<LocalLeader>m` add missing clause
+- `<LocalLeader>m` 없는 절 추가(add missing clause)
 - `<LocalLeader>f` refine item
 - `<LocalLeader>o` obvious proof search
-
-<LocalLeader>p proof search
-
-<LocalLeader>i open idris response window
-
-<LocalLeader>h show documentation
+- `<LocalLeader>p` proof search
+- `<LocalLeader>i` open idris response window
+- `<LocalLeader>h` 문서 보기(show documentation)
 
 ### atom
 
