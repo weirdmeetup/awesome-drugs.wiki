@@ -37,5 +37,7 @@ Bundle 'idris-hackers/idris-vim'
 - `<LocalLeader>i` open idris response window
 - `<LocalLeader>h` 문서 보기(show documentation)
 
+더 자세한건 이쪽으로: <https://github.com/idris-hackers/idris-vim>
+
 ### atom
 
