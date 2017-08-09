@@ -41,3 +41,17 @@ Bundle 'idris-hackers/idris-vim'
 
 ### atom
 
+## hello world
+
+Hello.idr 파일을 만듭니다.
+```idr
+module Main
+
+main : IO ()
+main = putStrLn "Hello, Idris World!"
+```
+
+```bash
+$ idris Hello.idr -o Hello
+$ ./Hello
+```
