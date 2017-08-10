@@ -6,6 +6,17 @@
 brew install idris
 ```
 
+## UN*X
+
+```shell
+# 하스켈 환경 설치
+curl -sSL https://get.haskellstack.org/ | sh
+stack setup
+
+# 이드리스 설치
+stack install idris
+```
+
 ## 에디터 설정
 
 ### vim
