@@ -6,3 +6,5 @@
 
 - repl에서 Type 1을 뽑을수는 없는가?
 
+
+[[다음|idris-study-ch-2]]
