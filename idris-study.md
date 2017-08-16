@@ -66,3 +66,5 @@ main = putStrLn "Hello, Idris World!"
 $ idris Hello.idr -o Hello
 $ ./Hello
 ```
+
+[[다음|idris-study-ch-1]]
