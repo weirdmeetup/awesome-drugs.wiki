@@ -1,0 +1,1 @@
+[[이전|idris-study-ch-2]] [[다음|idris-study-ch-4]]
