@@ -111,4 +111,4 @@ convert : Char -> String
 - repl에서 Type 1을 뽑을수는 없는가?
 <http://docs.idris-lang.org/en/latest/faq/faq.html#does-idris-have-universe-polymorphism-what-is-the-type-of-type>
 
-[[다음|idris-study-ch-2]]
+[[이전|idris-study]] [[다음|idris-study-ch-2]]
