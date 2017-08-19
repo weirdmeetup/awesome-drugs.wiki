@@ -250,8 +250,10 @@ Char is not a numeric type
 ```
 
 ## 2.2.3 고계 함수
-> A higher-order function is technically any function that takes another function as an argument. 
+
 함수를 인자로 받는 함수
+> A higher-order function is technically any function that takes another function as an argument. 
+
 
 ```idr
 Idris>  :let double: (Int -> Int) -> Int -> Int; double f x = f (f x)
