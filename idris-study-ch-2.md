@@ -290,3 +290,81 @@ pythagoras x y = sqrt (square x + square y)
   square : Double -> Double
   square x = x * x
 ```
+
+## 2.3 조합 형
+
+### 2.3.1 튜플
+
+```
+Idris> :let pair = ("Maro", 4)
+Idris> pair
+("Maro", 4) : (String, Integer)
+Idris> fst pair
+"Maro" : String
+Idris> snd pair
+4 : Integer
+```
+
+### 2.3.2 리스트
+
+head, tail만 알면대지 않냐능
+```idr
+Idris> head [1,2,3]
+1 : Integer
+Idris> tail [1,2,3]
+[2, 3] : List Integer
+Idris>
+Idris> :doc head
+Prelude.List.head : (l : List a) -> {auto ok : NonEmpty l} -> a
+    Get the first element of a non-empty list
+    Arguments:
+        (auto implicit) ok : NonEmpty l  -- proof that the list is non-empty
+
+    The function is Total
+Prelude.Stream.head : Stream a -> a
+    The first element of an infinite stream
+
+    The function is Total
+Idris> :doc tail
+Prelude.List.tail : (l : List a) -> {auto ok : NonEmpty l} -> List a
+    Get the tail of a non-empty list.
+    Arguments:
+        (auto implicit) ok : NonEmpty l  -- proof that the list is non-empty
+
+    The function is Total
+Prelude.Stream.tail : Stream a -> Stream a
+    All but the first element
+
+    The function is Total
+```
+
+### 2.3.2 리스트와 함수
+
+...
+
+## 2.4 이드리스 프로그램 완성하기
+
+### 2.4.1 들여쓰기
+
+인덴트 잘못하면 앞의 함수의 일부라 생각댐
+
+### 2.4.2 주석
+
+`|||`로 시작
+
+### 2.4.3 반응형 프로그램
+
+```idr
+Idris> :doc repl
+Prelude.Interactive.repl : (prompt : String) -> (onInput : String -> String) -> IO ()
+    A basic read-eval-print loop
+    Arguments:
+        prompt : String  -- the prompt to show
+
+        onInput : String -> String  -- the function to run on reading input, returning a String to output
+
+    The function is possibly not total due to: Prelude.Interactive.replWith
+```
+
+## 2.5 요약
+
