@@ -85,6 +85,8 @@ Idris> (cast i) + d
 1.1 : Double
 ```
 
+the로 타입 수동 지정 가능
+
 ```idr
 Idris> :doc the
 Prelude.Basics.the : (a : Type) -> (value : a) -> a
