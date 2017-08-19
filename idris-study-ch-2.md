@@ -101,7 +101,7 @@ Idris> the Int (cast (1.9 + 0.1))
 2 : Int
 ```
 
-2.1.3 문자와 문자열
+### 2.1.3 문자와 문자열
 
 ```idr
 Idris> :t "ab"
@@ -164,3 +164,9 @@ Prelude.Strings.substr : (index : Nat) -> (len : Nat) -> (subject : String) -> S
 
     The function is Total
 ```
+
+### 2.1.4 불린
+
+`!=`가 아니라 하스켈 스타일의 `/=` 쓰는 것만 기억하면 될듯
+
+### 2.2 펑션 타입과 선언
