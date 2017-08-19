@@ -174,12 +174,12 @@ Prelude.Strings.substr : (index : Nat) -> (len : Nat) -> (subject : String) -> S
 ### 2.2.1 펑션 타입과 선언
 
 ```idr
-double : Integer -> Integer
-double x = x + x
+Idris> :let double : Integer -> Integer;double x = x + x
+Idris> double 2
+4 : Integer
 ```
 
 선언부와 구현부가 있음.
-이 방법은 레플에서는 못쓰는 모양
 
 ## 2.2.2 파셜 어플리케이션
 하스켈에서 보던거랑 다르지 않음
@@ -196,8 +196,7 @@ Idris> add2 3
 ## 2.2.2 제네릭 펑션
 
 ```idr
-double : ty -> ty
-double x = x + x
+:let double : ty -> ty; double x = x + x
 ```
 
 ## 2.2.3 제네릭 펑션
@@ -243,6 +242,19 @@ Child interfaces:
 ```
 
 ```idr
-double : Num ty => ty -> ty
-double x = x + x
+Idris> :let double : Num ty => ty -> ty;double x = x + x
+Idris> double 3
+6 : Integer
+Idris> double 'a'
+Char is not a numeric type
+```
+
+## 2.2.3 고계 함수
+> A higher-order function is technically any function that takes another function as an argument. 
+함수를 인자로 받는 함수
+
+```idr
+Idris>  :let double: (Int -> Int) -> Int -> Int; double f x = f (f x)
+Idris> double (+ 5) 10
+20 : Int
 ```
