@@ -100,3 +100,17 @@ Prelude.Basics.the : (a : Type) -> (value : a) -> a
 Idris> the Int (cast (1.9 + 0.1))
 2 : Int
 ```
+
+2.1.3 문자와 문자열
+
+Idris> :t "ab"
+"ab" : String
+Idris> :t "a"
+"a" : String
+Idris> :t 'a'
+'a' : Char
+Idris> :t 'ab'
+'ab' : Type
+
+- 스트링 인터폴레이션은 없는듯함
+- 더하기연산은 `++`
