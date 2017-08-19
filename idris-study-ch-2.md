@@ -169,4 +169,80 @@ Prelude.Strings.substr : (index : Nat) -> (len : Nat) -> (subject : String) -> S
 
 `!=`가 아니라 하스켈 스타일의 `/=` 쓰는 것만 기억하면 될듯
 
-## 2.2 펑션 타입과 선언
+## 함수
+
+### 2.2.1 펑션 타입과 선언
+
+```idr
+double : Integer -> Integer
+double x = x + x
+```
+
+선언부와 구현부가 있음.
+이 방법은 레플에서는 못쓰는 모양
+
+## 2.2.2 파셜 어플리케이션
+하스켈에서 보던거랑 다르지 않음
+```idr
+Idris> :let add = (\x, y => x + y)
+Idris> add 1 2
+3 : Integer
+Idris> :let add2 = (add 2)
+Idris> add2 3
+5 : Integer
+```
+
+
+## 2.2.2 제네릭 펑션
+
+```idr
+double : ty -> ty
+double x = x + x
+```
+
+## 2.2.3 제네릭 펑션
+
+특정 인터페이스로 형을 제약할수 있음.
+```idr
+Idris> :doc Num
+Interface Num
+    The Num interface defines basic numerical arithmetic.
+
+Parameters:
+    ty
+
+Methods:
+    (+) : Num ty => ty -> ty -> ty
+
+        infixl 8
+
+        The function is Total
+    (*) : Num ty => ty -> ty -> ty
+
+        infixl 9
+
+        The function is Total
+    fromInteger : Num ty => Integer -> ty
+        Conversion from Integer.
+
+        The function is Total
+Implementations:
+    Num Integer
+    Num Int
+    Num Double
+    Num Bits8
+    Num Bits16
+    Num Bits32
+    Num Bits64
+    Num Nat
+
+Child interfaces:
+    Integral ty
+    Fractional ty
+    Neg ty
+```
+
+```idr
+double : Num ty => ty -> ty
+double x = x + x
+```
