@@ -193,13 +193,13 @@ Idris> add2 3
 ```
 
 
-## 2.2.2 제네릭 펑션
+## 2.2.3 제네릭 펑션
 
 ```idr
 :let double : ty -> ty; double x = x + x
 ```
 
-## 2.2.3 제네릭 펑션
+## 2.2.4 타입 제약이 있는 제네릭 펑션
 
 특정 인터페이스로 형을 제약할수 있음.
 ```idr
@@ -249,7 +249,7 @@ Idris> double 'a'
 Char is not a numeric type
 ```
 
-## 2.2.3 고계 함수
+## 2.2.5 고계 함수
 
 함수를 인자로 받는 함수
 > A higher-order function is technically any function that takes another function as an argument. 
@@ -259,4 +259,34 @@ Char is not a numeric type
 Idris>  :let double: (Int -> Int) -> Int -> Int; double f x = f (f x)
 Idris> double (+ 5) 10
 20 : Int
+```
+
+## 2.2.6 익명 함수
+
+
+```idr
+Idris>  :let twice: (Int -> Int) -> Int -> Int; twice f x = f (f x)
+Idris> twice (\x => x * x) 2
+16 : Int
+```
+
+
+## 2.2.7 let, where
+
+let은 in절에서 사용할 로컬 스코프라 생각하면 될듯
+```idr
+Idris> let x = 50 in x + x
+100 : Integer
+Idris> x
+No such variable x
+```
+
+where는 let과 같지만 값이 아닌 함수가 들어감
+
+```idr
+pythagoras : Double -> Double -> Double
+pythagoras x y = sqrt (square x + square y)
+ where
+  square : Double -> Double
+  square x = x * x
 ```
