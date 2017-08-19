@@ -116,3 +116,51 @@ Idris> :t 'ab'
 
 - 스트링 인터폴레이션은 없는듯함
 - 더하기연산은 `++`
+
+있을법한 메서드가 있음.
+```idr
+Idris> :doc length
+Prelude.List.length : List a -> Nat
+    Compute the length of a list.
+
+    Runs in linear time
+
+    The function is Total
+Prelude.Strings.length : String -> Nat
+    Returns the length of the string.
+
+        > length ""
+        0
+
+        > length "ABC"
+        3
+
+    The function is Total
+Idris> :doc reverse
+Prelude.List.reverse : List a -> List a
+    Return the elements of a list in reverse order.
+
+    The function is Total
+Prelude.Strings.reverse : String -> String
+    Reverses the elements within a String.
+
+        > reverse "ABC"
+        "CBA"
+
+        > reverse ""
+        ""
+
+    The function is Total
+Idris> :doc substr
+Prelude.Strings.substr : (index : Nat) -> (len : Nat) -> (subject : String) -> String
+    Returns a substring of a given string
+    Arguments:
+        index : Nat  -- The (zero based) index of the string to extract. If this is beyond the end of the string, the
+        function returns the empty string.
+
+        len : Nat  -- The desired length of the substring. Truncated if this exceeds the length of the input.
+
+        subject : String  -- The string to return a portion of
+
+    The function is Total
+```
