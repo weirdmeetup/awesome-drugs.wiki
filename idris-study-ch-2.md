@@ -368,3 +368,4 @@ Prelude.Interactive.repl : (prompt : String) -> (onInput : String -> String) -> 
 
 ## 2.5 요약
 
+[[이전|idris-study-ch-1]] [[다음|idris-study-ch-3]]
