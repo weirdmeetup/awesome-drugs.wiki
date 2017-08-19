@@ -169,4 +169,4 @@ Prelude.Strings.substr : (index : Nat) -> (len : Nat) -> (subject : String) -> S
 
 `!=`가 아니라 하스켈 스타일의 `/=` 쓰는 것만 기억하면 될듯
 
-### 2.2 펑션 타입과 선언
+## 2.2 펑션 타입과 선언
