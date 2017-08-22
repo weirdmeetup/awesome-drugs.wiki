@@ -52,6 +52,16 @@ Bundle 'idris-hackers/idris-vim'
 
 ### atom
 
+- Ctrl-Alt-A Adds a skeleton definition for the name under the cursor
+- Ctrl-Alt-C Splits a definition into pattern-matching clauses for the name under the cursor
+- Ctrl-Alt-D Displays documentation for the name under the cursor
+- Ctrl-Alt-L Lifts a hole to the top level as a new function declaration
+- Ctrl-Alt-M Replaces a hole with a case expression that matches on an intermediate result
+- Ctrl-Alt-R Reloads and type-checks the current buffer
+- Ctrl-Alt-S Searches for an expression that satisfies the type of the hole name under the cursor
+- Ctrl-Alt-T Displays the type of the name under the cursor
+
+
 ## hello world
 
 Hello.idr 파일을 만듭니다.
